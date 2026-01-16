@@ -47,7 +47,6 @@ const carroDoJoao = new Carro("Toyota", "Corolla", 2022, 4);
 const motoDaMaria = new Moto("Honda", "CB 500", 2023, 500);
 const carroDaAna = new Carro("Fiat", "Uno", 2010, 2);
 
-// Testando os objetos (Opcional, apenas para ver funcionar no console)
 carroDoJoao.detalhes();
 carroDoJoao.acelerar();
 carroDoJoao.abrirPortaMalas();
